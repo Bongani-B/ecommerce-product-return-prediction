@@ -1,0 +1,104 @@
+feature,importance
+numerical__product_rating,0.01850781
+categorical__category_Footwear,0.0152874645
+categorical__category_Apparel,0.014747531
+categorical__fit_type_Regular fit,0.014645049
+categorical__colour_Green,0.01293097
+categorical__delivery_region_Eastern Cape,0.01278944
+categorical__size_XS,0.012741593
+categorical__delivery_region_Western Cape,0.012012362
+categorical__subcategory_T-Shirts,0.011970152
+categorical__subcategory_Knitwear,0.011931817
+categorical__size_S,0.011905714
+categorical__size_standard_EU,0.011733429
+categorical__colour_Olive,0.0116198
+categorical__subcategory_Dresses,0.01156228
+numerical__size_views,0.01144113
+categorical__size_7,0.011401054
+categorical__colour_Red,0.011400618
+categorical__size_M,0.0113725895
+categorical__subcategory_Shirts,0.011330842
+categorical__subcategory_Denim,0.011297421
+categorical__subcategory_Trousers,0.01125907
+categorical__colour_Cream,0.011195449
+categorical__fit_type_Relaxed fit,0.011151337
+categorical__fit_type_Wide,0.011109509
+categorical__subcategory_Sneakers,0.011094311
+numerical__seller_rating,0.011086314
+categorical__colour_Beige,0.011030403
+categorical__subcategory_Heels,0.011018801
+categorical__colour_Burgundy,0.011007272
+numerical__late_rate,0.010962583
+categorical__subcategory_Blouses,0.010946421
+categorical__colour_Black,0.010906263
+categorical__delivery_region_Limpopo,0.010655684
+numerical__basket_removals,0.0105384225
+categorical__subcategory_Activewear,0.010440626
+numerical__unique_search_queries,0.010403934
+categorical__subcategory_Jackets,0.010395604
+categorical__size_3,0.010335536
+categorical__subcategory_Skirts,0.010330009
+numerical__review_count,0.010216474
+categorical__size_standard_US,0.010203538
+categorical__colour_Blue,0.010112305
+categorical__colour_Charcoal,0.010092261
+categorical__delivery_region_Mpumalanga,0.010087021
+categorical__fit_type_Not specified,0.01006128
+categorical__colour_White,0.010049064
+categorical__fit_type_Narrow,0.010038926
+categorical__size_standard_UK,0.010030832
+categorical__delivery_type_Pickup point,0.01001666
+numerical__complaint_rate,0.010000298
+categorical__subcategory_Formal Shoes,0.009978581
+numerical__discount_amount,0.009961071
+numerical__unit_price,0.009948352
+categorical__subcategory_Boots,0.009934586
+numerical__shipping_time_days,0.009900486
+categorical__size_12,0.009894936
+numerical__order_year,0.009891446
+categorical__colour_Grey,0.00986435
+categorical__delivery_type_Locker,0.009857837
+categorical__colour_Multi,0.009827727
+categorical__subcategory_Sandals,0.009803561
+categorical__size_5,0.009799493
+numerical__final_price,0.009746816
+categorical__delivery_type_Seller delivery,0.009746799
+categorical__size_XL,0.00965404
+categorical__delivery_region_KwaZulu-Natal,0.009613872
+categorical__delivery_region_North West,0.009610087
+numerical__review_views,0.009463091
+numerical__promised_lead_days,0.009439928
+categorical__size_XXL,0.00938007
+categorical__seller_status_Active,0.009375148
+categorical__size_L,0.009341413
+numerical__order_month,0.009298183
+numerical__product_views,0.009286394
+categorical__delivery_region_Free State,0.009266016
+categorical__colour_Pink,0.009227209
+categorical__size_standard_alpha,0.009139576
+categorical__delivery_region_Northern Cape,0.00913476
+numerical__order_day_of_week,0.009099086
+categorical__seller_status_Under review,0.009084823
+categorical__colour_Brown,0.008889107
+categorical__colour_Navy,0.008813291
+numerical__basket_adds,0.008806683
+categorical__size_6,0.008743243
+categorical__delivery_region_Gauteng,0.008709799
+categorical__size_9,0.008641837
+categorical__size_10,0.008624716
+categorical__fit_type_Slim fit,0.008590298
+categorical__size_8,0.008454261
+categorical__delivery_type_Home delivery,0.008344839
+categorical__seller_status_Suspended,0.00829591
+categorical__size_11,0.007844895
+numerical__is_weekend_order,0.0076018563
+categorical__size_4,0.0070586274
+categorical__delivery_region_infrequent_sklearn,0.006862262
+categorical__delivery_type_Home  delivery,0.006747936
+categorical__delivery_type_home delivery,0.006100846
+categorical__delivery_type_infrequent_sklearn,0.005894589
+categorical__delivery_region_GAUTENG,0.0
+categorical__delivery_type_pickup point,0.0
+categorical__delivery_region_gauteng,0.0
+categorical__seller_status_Terminated,0.0
+categorical__delivery_type_HOME DELIVERY,0.0
